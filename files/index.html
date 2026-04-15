@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ethan Malan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Nav -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">EM</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Get in Touch</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting anim-fade" style="--delay:0.15s">Hello, I'm</p>
+        <h1 class="hero-name anim-fade" style="--delay:0.3s">Ethan Malan</h1>
+        <p class="hero-tagline anim-fade" style="--delay:0.45s">Growth-minded builder at the intersection of <em>sales</em>, <em>technology</em>, and <em>data</em>.</p>
+        <div class="hero-meta anim-fade" style="--delay:0.6s">
+          <span>BYU '27 &mdash; Information Systems</span>
+          <span class="dot"></span>
+          <span>Provo, UT</span>
+        </div>
+        <div class="hero-actions anim-fade" style="--delay:0.75s">
+          <a href="#experience" class="btn btn-primary">View My Work</a>
+          <a href="https://www.linkedin.com/in/ethan-malan/" target="_blank" class="btn btn-ghost">LinkedIn &nearr;</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap anim-fade" style="--delay:0.4s">
+        <div class="hero-photo-frame">
+          <img src="assets/photo.jpg" alt="Ethan and his wife by a river" class="hero-photo">
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll anim-fade" style="--delay:1.2s">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-label">About</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2>I build systems that drive revenue.</h2>
+          <p>I'm a junior at BYU's Marriott School of Business studying Information Systems, with a 3.76 GPA. My background blends high-performance sales with technical execution &mdash; I've closed over $500k in revenue at Vivint, co-founded a voice AI startup, and built data pipelines that tripled weekly qualified meetings at NeuroNova.</p>
+          <p>I served a two-year mission in Barranquilla, Colombia, where I became fluent in Spanish and led mission-wide technology initiatives. Outside of work, you'll find me fly fishing, on the golf course, or cooking something new.</p>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat">
+            <span class="stat-number" data-count="500">0</span><span class="stat-suffix">k+</span>
+            <span class="stat-label">Revenue Generated</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="300">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Leads Automated Weekly</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="65">0</span><span class="stat-suffix">%</span>
+            <span class="stat-label">Hold Rate Improvement</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="6">0</span><span class="stat-suffix"></span>
+            <span class="stat-label">Paying Clients, 0% Churn</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-label">Experience</div>
+      <h2 class="section-title reveal">Where I've Made an Impact</h2>
+      <div class="exp-grid">
+
+        <a href="neuronova.html" class="exp-card reveal" style="--delay:0.1s">
+          <div class="exp-card-top">
+            <div class="exp-icon">N</div>
+            <span class="exp-arrow">&rarr;</span>
+          </div>
+          <h3>NeuroNova</h3>
+          <p class="exp-role">Growth & Account Manager</p>
+          <p class="exp-date">Jan 2025 &mdash; Present</p>
+          <p class="exp-preview">Scaled weekly qualified meetings from 8 to 30+ through data-driven funnel optimization and CRM automation.</p>
+          <div class="exp-tags">
+            <span>HubSpot</span><span>Data Pipelines</span><span>Sales Ops</span>
+          </div>
+        </a>
+
+        <a href="aventra.html" class="exp-card reveal" style="--delay:0.2s">
+          <div class="exp-card-top">
+            <div class="exp-icon">A</div>
+            <span class="exp-arrow">&rarr;</span>
+          </div>
+          <h3>Aventra AI</h3>
+          <p class="exp-role">Co-Founder</p>
+          <p class="exp-date">Mar 2025 &mdash; Jul 2025</p>
+          <p class="exp-preview">Built a voice AI receptionist SaaS from zero, acquiring 6 paying clients with 0% churn.</p>
+          <div class="exp-tags">
+            <span>OpenAI</span><span>Twilio</span><span>Zapier</span>
+          </div>
+        </a>
+
+        <a href="vivint.html" class="exp-card reveal" style="--delay:0.3s">
+          <div class="exp-card-top">
+            <div class="exp-icon">V</div>
+            <span class="exp-arrow">&rarr;</span>
+          </div>
+          <h3>Vivint</h3>
+          <p class="exp-role">Account Manager</p>
+          <p class="exp-date">Apr 2024 &mdash; Dec 2024</p>
+          <p class="exp-preview">Generated $500k+ in revenue, closing 75 deals in under 4 months. Top 3 among all first-year reps.</p>
+          <div class="exp-tags">
+            <span>D2D Sales</span><span>Revenue</span><span>Top Performer</span>
+          </div>
+        </a>
+
+        <a href="mission.html" class="exp-card reveal" style="--delay:0.4s">
+          <div class="exp-card-top">
+            <div class="exp-icon">M</div>
+            <span class="exp-arrow">&rarr;</span>
+          </div>
+          <h3>Volunteer Service</h3>
+          <p class="exp-role">Mission &mdash; Colombia</p>
+          <p class="exp-date">Jul 2021 &mdash; Jun 2023</p>
+          <p class="exp-preview">Led mission-wide tech initiatives, managed digital media campaigns, and became fluent in Spanish.</p>
+          <div class="exp-tags">
+            <span>Leadership</span><span>Spanish</span><span>Meta Ads</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label">Skills & Tools</div>
+      <div class="skills-grid reveal">
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <div class="skill-pills">
+            <span>Python</span><span>SQL</span><span>Node.js</span><span>Spanish (Fluent)</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Tools & Platforms</h4>
+          <div class="skill-pills">
+            <span>HubSpot</span><span>Tableau</span><span>Excel</span><span>Zapier</span><span>Twilio</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Other</h4>
+          <div class="skill-pills">
+            <span>Meta Ads</span><span>Adobe Premiere</span><span>CRM Automation</span><span>Data Pipelines</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-inner reveal">
+        <h2>Let's Connect</h2>
+        <p>I'm always open to new opportunities, interesting conversations, and challenging problems.</p>
+        <div class="contact-links">
+          <a href="mailto:emalan10@byu.edu" class="btn btn-primary">emalan10@byu.edu</a>
+          <a href="tel:5599813714" class="btn btn-ghost">(559) 981-3714</a>
+          <a href="https://www.linkedin.com/in/ethan-malan/" target="_blank" class="btn btn-ghost">LinkedIn &nearr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Ethan Malan</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
